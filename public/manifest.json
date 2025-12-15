@@ -16,6 +16,11 @@
       "src": "logo512.png",
       "type": "image/png",
       "sizes": "512x512"
+    },
+    {
+      "src": "person.webp",
+      "type": "image/webp",
+      "sizes": "180x180"
     }
   ],
   "start_url": ".",
